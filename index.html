@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wheel of Fortune</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Wheel of Fortune</h1>
+        
+        <div class="wheel-container">
+            <div class="pointer">
+                <div class="pointer-inner"></div>
+            </div>
+            <canvas id="wheel" width="500" height="500"></canvas>
+        </div>
+        
+        <div class="result-container">
+            <h2>Result: <span id="result">Spin the wheel!</span></h2>
+        </div>
+        
+        <div class="control-panel">
+            <div class="input-group">
+                <input type="text" id="option-input" placeholder="Add an option...">
+                <button id="add-btn" class="btn">Add</button>
+            </div>
+            <button id="spin-btn" class="btn btn-primary">Spin</button>
+        </div>
+        
+        <div class="options-container">
+            <h3>Current Options</h3>
+            <ul id="options-list"></ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
